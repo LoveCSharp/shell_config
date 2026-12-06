@@ -96,6 +96,14 @@ $env.PATH = $env.PATH | prepend $"($RUST_STR_LOC)/cargo/bin"
 #index = "https://rsproxy.cn/crates.io-index"
 #[net]
 #git-fetch-with-cli = true
+## zig 编程环境配置
+let ZVM_STR_LOC = $"($LANGS_STR_LOC)/ZVM"
+let ZVM_INSTALL = $ZVM_STR_LOC
+let ZVM_PATH = $"($ZVM_STR_LOC)/zvm-data"
+$env.ZVM_INSTALL = $ZVM_INSTALL
+$env.ZVM_PATH = $ZVM_PATH
+$env.PATH = $env.PATH | prepend $"($ZVM_PATH)/bin"
+
 
 # vcs工具配置
 ## git配置

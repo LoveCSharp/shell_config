@@ -57,7 +57,7 @@ $env:NPM_CONFIG_REGISTRY="https://registry.npmmirror.com/"
 ## python 编程环境配置
 ### UV 配置
 $UV_STR_LOC = "$DEV_LANGS_STR_LOC\uv"
-#$env:path = "$UV_STR_LOC;$env:path"	# $UV_STR_LOC关联设置 
+#$env:path = "$UV_STR_LOC;$env:path"	# $UV_STR_LOC关联设置
 $env:UV_PYTHON_INSTALL_MIRROR = "https://registry.npmmirror.com/-/binary/python-build-standalone"
 $env:UV_DEFAULT_INDEX = "https://mirrors.aliyun.com/pypi/simple"
 $env:UV_INDEX_URL = "https://mirrors.aliyun.com/pypi/simple"
@@ -101,6 +101,13 @@ $env:path = "$RUST_STR_LOC\cargo\bin;$env:path"
 #index = "https://rsproxy.cn/crates.io-index"
 #[net]
 #git-fetch-with-cli = true
+## zig 编程环境配置
+$ZVM_STR_LOC = "$DEV_LANGS_STR_LOC\zvm"
+$ZVM_INSTALL = $ZVM_STR_LOC
+$ZVM_PATH = "$ZVM_STR_LOC\zvm-data"
+$env:ZVM_INSTALL = $ZVM_INSTALL
+$env:ZVM_PATH = $ZVM_PATH
+$env:path = "$ZVM_PATH\bin;$env:path"
 
 # vcs工具配置
 ## git
